@@ -212,6 +212,14 @@ code, .code, .inline-code {
     }
 }
 
+.github-icon {
+    width: 13px;
+    height: 13px;
+    display: inline-block;
+    vertical-align: -2px;
+    margin-left: 3px;
+}
+
 .example-entry {
     margin: 20px 0;
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
